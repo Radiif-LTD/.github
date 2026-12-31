@@ -13,6 +13,7 @@
 - [saudi-legal-ai-eval](https://github.com/Radiif-LTD/saudi-legal-ai-eval): test legal AI models against Saudi law (10 checks, Arabic citation extractor, citation-trap test).
 - [arabic-medical-ai-review-kit](https://github.com/Radiif-LTD/arabic-medical-ai-review-kit): schema, rubric and agreement tool for clinicians reviewing Arabic medical AI answers.
 - [arabic-legal-preference-kit](https://github.com/Radiif-LTD/arabic-legal-preference-kit): schema, rubric and tools for lawyers ranking two Arabic legal AI answers (agreement, gold checks, DPO/SFT export).
+- [arabic-legal-citation-normalizer](https://github.com/Radiif-LTD/arabic-legal-citation-normalizer): reads Arabic article citations, including numbers written in words (المادة الخمسون بعد الخمسمائة) and Egyptian-style law references, tested on 22 lawyer-written citations.
 
 ## Open data
 
