@@ -14,6 +14,7 @@
 - [arabic-medical-ai-review-kit](https://github.com/Radiif-LTD/arabic-medical-ai-review-kit): schema, rubric and agreement tool for clinicians reviewing Arabic medical AI answers.
 - [arabic-legal-preference-kit](https://github.com/Radiif-LTD/arabic-legal-preference-kit): schema, rubric and tools for lawyers ranking two Arabic legal AI answers (agreement, gold checks, DPO/SFT export).
 - [arabic-legal-citation-normalizer](https://github.com/Radiif-LTD/arabic-legal-citation-normalizer): reads Arabic article citations, including numbers written in words (المادة الخمسون بعد الخمسمائة) and Egyptian-style law references, tested on 22 lawyer-written citations.
+- [arabic-legal-ai-error-taxonomy](https://github.com/Radiif-LTD/arabic-legal-ai-error-taxonomy): the five error categories Saudi lawyers used to label Arabic legal AI answers (wrong concept, wrong article, over-generalization, missing information, wording), with QC rules and a checker.
 
 ## Open data
 
